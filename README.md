@@ -64,6 +64,27 @@ This makes Vector Tongue relevant to:
 
 ---
 
+## Why 2027
+
+From **December 2, 2027**, the EU AI Act's high-risk obligations apply to
+Annex III systems, including AI used to recruit, screen, rank, and evaluate
+people. Those obligations (Articles 9–15) demand lifetime risk management,
+technical documentation, record-keeping, human oversight, and monitoring:
+evidence, over time, that the system still behaves the way you documented
+it. New York City's Local Law 144 has required annual independent bias
+audits of automated employment decision tools since 2023.
+
+A vendor model swap can invalidate that documentation without a single
+line of your code changing. Vector Tongue is the standing answer to the
+question those obligations force: **what changed when the model changed,
+where, and does it matter?**
+
+Full timeline, sources, and honest limits:
+[docs/WHY_2027.md](docs/WHY_2027.md). Founding pilot:
+[docs/FOUNDING_PILOT.md](docs/FOUNDING_PILOT.md).
+
+---
+
 ## What is differentiated here
 
 Many AI evaluation and observability tools score known outputs, trace requests, or monitor production systems. Vector Tongue focuses on a narrower and more operational question: **whether a behavioral mapping learned between two AI systems generalizes to unseen prompts, and whether the residual change is acceptable for release.**
