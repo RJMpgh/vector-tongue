@@ -1,0 +1,82 @@
+{
+  "registry_id": "vector-tongue-transparency-registry",
+  "version": "0.1.0",
+  "status": "seeded",
+  "steward": "RJ Marler",
+  "description": "Public, append-only, hash-chained record of Vector Tongue model-change assurance events: audits, monitor runs, verifications, and milestones. Certificate Transparency for AI model changes, per docs/PRODUCT.md module 3.",
+  "hash_algorithm": "sha256",
+  "canonicalization": "entry_hash is the SHA-256 of the entry object without its entry_hash field, serialized as JSON with sorted keys, separators (',', ':'), UTF-8 encoding. The genesis entry's prev_hash is 64 zero characters. See src/vector_tongue/registry.py.",
+  "entries": [
+    {
+      "seq": 0,
+      "event_date": "2025-08-05",
+      "recorded_date": "2026-12-06",
+      "type": "genesis",
+      "claim": "Vector Tongue was publicly disclosed by RJ Marler on August 5, 2025, in the RJMpgh GitHub profile README ('Public Theory Disclosure: Vector Tongue + Predictive Drift Prediction Layer'). This chain starts from that disclosure: entries record events from that date forward and cannot be backdated before it.",
+      "evidence": {
+        "type": "repository_file",
+        "ref": "docs/ORIGINAL_DISCLOSURE.md",
+        "sha256": "4734425cd2ef78460cde36be15586266afc401c60b450a05cd41f1dbc1c60c37",
+        "note": "Preserves the substantive text of the August 5, 2025 disclosure as published."
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "0d11dcea9e31d2950375e074ed54729699be41d553f90d569adf6d1305919bc9"
+    },
+    {
+      "seq": 1,
+      "event_date": "2026-11-17",
+      "recorded_date": "2026-12-06",
+      "type": "verification",
+      "claim": "Independent local verification of github.com/RJMpgh/vector-tongue: the clone matched the steward's snapshot at commit 8de378e and the full Python test suite passed, 34 of 34 tests.",
+      "evidence": {
+        "type": "git_commit",
+        "ref": "8de378e",
+        "note": "Main HEAD at verification; test suite under tests/."
+      },
+      "prev_hash": "0d11dcea9e31d2950375e074ed54729699be41d553f90d569adf6d1305919bc9",
+      "entry_hash": "c97ba362c651f5eac1f3ac3af667b047bda2d453358563f784598e660a0e5d57"
+    },
+    {
+      "seq": 2,
+      "event_date": "2026-11-29",
+      "recorded_date": "2026-12-06",
+      "type": "verification",
+      "claim": "Marlerian Anchor Registry verified by an independent local run: branch agent/marlerian-anchor-registry at commit 14aa781 passed 48 of 48 tests, and the marlerian-baseline registry (version 0.1.0-draft, status illustrative-draft, steward RJ Marler, 4 anchors) loaded. An adapted port of the anchor registry was carried onto main at commit e5f7449 and is the calibration layer this transparency registry builds on; main's copy of anchors/marlerian-baseline-v0.1.json loads with source SHA-256 fb37effc5fc474c2865f717a691d034ab499913e6bcc3a37b2e57f59fbba960b.",
+      "evidence": {
+        "type": "git_commit",
+        "ref": "14aa7815fc0b89f4f6cb4506eb07a0cceb4e4895",
+        "note": "Branch agent/marlerian-anchor-registry; adapted port on main at e5f7449."
+      },
+      "prev_hash": "c97ba362c651f5eac1f3ac3af667b047bda2d453358563f784598e660a0e5d57",
+      "entry_hash": "54ba22d6171ce9ea52de8cc21d915c347da6b6529a26fdd3df5c92fbf6a848f0"
+    },
+    {
+      "seq": 3,
+      "event_date": "2026-12-02",
+      "recorded_date": "2026-12-06",
+      "type": "product_definition",
+      "claim": "The Vector Tongue product definition was published as docs/PRODUCT.md: one product, four modules (VT Audit, VT Monitor, VT Registry, SDL Sense Monitor), each labeled with its real status. The founding offer is $1,500 per audit for the first three pilots. At this date there were no customers and no payments: commercial success is NOT_MEASURED.",
+      "evidence": {
+        "type": "git_commit",
+        "ref": "2e3de99433349a7499182a372cbbb0d831d28010",
+        "note": "Adds docs/PRODUCT.md on main."
+      },
+      "prev_hash": "54ba22d6171ce9ea52de8cc21d915c347da6b6529a26fdd3df5c92fbf6a848f0",
+      "entry_hash": "1ffcb4d3a1c116f01f7f0f1aa3f07eb888fc7e7a2898ff60b041cc66643d5533"
+    },
+    {
+      "seq": 4,
+      "event_date": "2026-12-06",
+      "recorded_date": "2026-12-06",
+      "type": "registry_seed",
+      "claim": "This transparency registry was seeded on December 6, 2026, with entries 0-4. Status at seeding: seeded by the steward from his own dated record; no paid attestations, no external entries, and no customers yet. Vector Tongue Level 4 - predicting a real target model better than baselines on held-out prompts - is NOT_MEASURED: not yet established, per docs/CLAIMS_AND_LIMITATIONS.md.",
+      "evidence": {
+        "type": "repository_file",
+        "ref": "registry/entries.json",
+        "note": "This file. Verify with src/vector_tongue/registry.py (load_registry / verify_registry)."
+      },
+      "prev_hash": "1ffcb4d3a1c116f01f7f0f1aa3f07eb888fc7e7a2898ff60b041cc66643d5533",
+      "entry_hash": "f207cbb85373a588bac1d886253c0ecce8f5f1c0185689327690a4ddf24d3b4d"
+    }
+  ]
+}

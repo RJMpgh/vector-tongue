@@ -25,6 +25,13 @@ from .provenance import verify_manifest
 from .anchors import Anchor, AnchorRegistry, AnchorRegistryError, AnchorSpaceCalibrator, load_anchor_registry
 from .mel import MELAtom, MELMessage, MELComparison, MELError, compare_mel, validate_mel_json
 from .mel_policy import MELPolicy, MELPolicyReport, evaluate_mel_policy
+from .registry import (
+    RegistryEntry,
+    TransparencyRegistry,
+    TransparencyRegistryError,
+    load_registry,
+    verify_registry,
+)
 
 __all__ = [
     "cosine_similarity",
@@ -56,4 +63,9 @@ __all__ = [
     "MELPolicy",
     "MELPolicyReport",
     "evaluate_mel_policy",
+    "RegistryEntry",
+    "TransparencyRegistry",
+    "TransparencyRegistryError",
+    "load_registry",
+    "verify_registry",
 ]
