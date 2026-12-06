@@ -1,18 +1,32 @@
 cff-version: 1.2.0
 message: "If Vector Tongue contributes to your work, cite this software and its originator."
-title: "Vector Tongue: Output-Only Cross-Model Translation and Drift Evaluation"
+title: "Vector Tongue: Model Change Assurance via Output-Only Analysis"
 type: software
 authors:
   - family-names: Marler
     given-names: RJ
-version: 0.2.0
+version: 0.3.0
 date-released: 2026-07-27
 repository-code: "https://github.com/RJMpgh/vector-tongue"
 url: "https://github.com/RJMpgh/vector-tongue"
+abstract: >-
+  Vector Tongue is a black-box Model Change Assurance framework created
+  by RJ Marler. It tests whether AI model behavior changed across a
+  model, provider, prompt, or policy change using only observable
+  outputs (Output-Only Analysis), measures cross-model behavioral
+  drift, grades the evidence, and returns an explicit release-gate
+  verdict. Vector Tongue was publicly disclosed on August 5, 2025;
+  the disclosure and priority record are preserved in
+  docs/ORIGINAL_DISCLOSURE.md and docs/PRIORITY_AND_PROVENANCE.md.
 keywords:
   - output-only analysis
+  - model change assurance
+  - black-box auditing
+  - ai auditing
   - model evaluation
   - behavioral drift
   - cross-model translation
+  - llm evaluation
+  - release gating
   - embeddings
 license: LicenseRef-All-Rights-Reserved
