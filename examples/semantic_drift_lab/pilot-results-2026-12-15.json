@@ -1,0 +1,154 @@
+{
+  "status": "synthetic pipeline validation; real drift NOT_MEASURED",
+  "sense_shift_constant_frequency": {
+    "jsd": 0.31900495808280316,
+    "null_p": 0.0,
+    "null_95": 0.005585642882425322
+  },
+  "sense_no_shift_control": {
+    "jsd": 0.00037802597884019264,
+    "null_p": 0.846,
+    "null_95": 0.005446283526261222
+  },
+  "vt_translation_heldout_mse": {
+    "identity": 0.159865449644368,
+    "mean_shift": 0.0723443446090582,
+    "affine_ridge": 0.004004467308868778,
+    "shuffled_ridge": 0.038370523960442875,
+    "gain_ridge_vs_identity": 0.9749510146327615,
+    "gain_ridge_vs_mean_shift": 0.9446471271457565
+  },
+  "collected_documents": 10,
+  "manifest": [
+    {
+      "title": "Member appointed to the Independent Advisory Panel on Deaths in Detention",
+      "url": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention",
+      "content_id": "b88f52ed-7e13-4aa7-b0b1-b13099b4e84b",
+      "published_at": "2026-12-15T16:42:42+00:00",
+      "updated_at": "2026-12-15T16:42:42+00:00",
+      "retrieved_at": "2026-12-15T22:12:41.454213+00:00",
+      "raw_hash": "511d49ac5cadaf008feb28a6bedbca21dd315fde550f917ed0fcde83e0e28b18",
+      "normalized_hash": "e5597a51f4f5007d53245c6e5696cfa44429564625fd05d7d606825f937289f5",
+      "body_chars": 1356,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "4d61a52c9cc08f6b57567b54ae8e6421d80c941b71aaa2b06e79de4f48ab8274"
+    },
+    {
+      "title": "Ministry of Justice gender pay gap report: 2026",
+      "url": "https://www.gov.uk/government/publications/ministry-of-justice-gender-pay-gap-report-2026",
+      "content_id": "e7ebc532-dea2-4476-ba0f-becee968725b",
+      "published_at": "2026-12-15T16:00:12+00:00",
+      "updated_at": "2026-12-15T16:00:12+00:00",
+      "retrieved_at": "2026-12-15T22:12:42.249878+00:00",
+      "raw_hash": "678641b7d7da4c2cd954807fe621ac0ca0048a1064f88e7a4777b2c2690e3d98",
+      "normalized_hash": "e9d86e4a4941d856e7693a581488e3fed01239a8d7187dd07a1918f05ced9021",
+      "body_chars": 94,
+      "prev_hash": "4d61a52c9cc08f6b57567b54ae8e6421d80c941b71aaa2b06e79de4f48ab8274",
+      "entry_hash": "d46adf3d26428fe76deea4d0b22b0a6446f8ee104975f6838e5ae8a5321452f9"
+    },
+    {
+      "title": "Ministry of Justice spend control data: July 2026 to September 2026",
+      "url": "https://www.gov.uk/government/publications/ministry-of-justice-spend-control-data-july-2026-to-september-2026",
+      "content_id": "125589ed-ab90-47d6-9a9e-03336e577e73",
+      "published_at": "2026-12-15T16:00:11+00:00",
+      "updated_at": "2026-12-15T16:00:11+00:00",
+      "retrieved_at": "2026-12-15T22:12:42.743473+00:00",
+      "raw_hash": "91ede2bd4978a38b5cd43395b4ff932ff142edad914351c08d3f70f3fe38ca37",
+      "normalized_hash": "e34634e83161e24e1b162a262ee7d2fd54f31f1f9475d9d3a86caaf7f0c93362",
+      "body_chars": 117,
+      "prev_hash": "d46adf3d26428fe76deea4d0b22b0a6446f8ee104975f6838e5ae8a5321452f9",
+      "entry_hash": "3ed40de71bc8897dbf36f253beb36aff2045334ae430b3c79884d4e847611efd"
+    },
+    {
+      "title": "MOJ Business Appointment Rules",
+      "url": "https://www.gov.uk/government/publications/moj-business-appointment-rules",
+      "content_id": "15cc9220-521d-4781-8e0b-d103f190ee80",
+      "published_at": "2016-02-19T00:00:00+00:00",
+      "updated_at": "2026-12-15T16:00:11+00:00",
+      "retrieved_at": "2026-12-15T22:12:44.259300+00:00",
+      "raw_hash": "805c5334d544f26cfabe059cee7c2a617b377b7b3dc51de0b2a525f4a2363c45",
+      "normalized_hash": "6af3bc635a1e9944cb3f7c2925305054199387f6b5b40c5c2c3964c6e7dc8a9e",
+      "body_chars": 2629,
+      "prev_hash": "3ed40de71bc8897dbf36f253beb36aff2045334ae430b3c79884d4e847611efd",
+      "entry_hash": "6d7be1eca332a07bb5adac8870ba209b2aea96b20a90be9ce9ea2efdf31066df"
+    },
+    {
+      "title": "MOJ: senior officials' hospitality, travel and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/moj-senior-officials-hospitality-travel-and-meetings-july-to-september-2026",
+      "content_id": "78ceed73-45a3-4610-b9b2-8982f6c79785",
+      "published_at": "2026-12-15T16:00:11+00:00",
+      "updated_at": "2026-12-15T16:00:11+00:00",
+      "retrieved_at": "2026-12-15T22:12:45.405765+00:00",
+      "raw_hash": "f339aa863a4f8ee83df00cbc1e40cedea0eb0f721fed374085ded9485021e117",
+      "normalized_hash": "19b68b1e0a551d796824d3a8a3212b2e92a16e2723c9503da2472860601d7ec2",
+      "body_chars": 193,
+      "prev_hash": "6d7be1eca332a07bb5adac8870ba209b2aea96b20a90be9ce9ea2efdf31066df",
+      "entry_hash": "5e059a2b057aa2672543ef6d87b056b317d40af41d16d769446f0fca7bdff416"
+    },
+    {
+      "title": "MOJ: special advisers' hospitality, travel and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/moj-special-advisers-hospitality-travel-and-meetings-july-to-september-2026",
+      "content_id": "af755f6c-1b62-4487-8dc0-2f51d30f2946",
+      "published_at": "2026-12-15T16:00:11+00:00",
+      "updated_at": "2026-12-15T16:00:11+00:00",
+      "retrieved_at": "2026-12-15T22:12:46.737882+00:00",
+      "raw_hash": "a80b3cb68e1cb8acc15a4c10d33395047a84eadec787c471f87c552f87221604",
+      "normalized_hash": "2937d5b6e485ef999e5f95b843861a2f5050f7b0c862858bf2a85559e7a91e98",
+      "body_chars": 178,
+      "prev_hash": "5e059a2b057aa2672543ef6d87b056b317d40af41d16d769446f0fca7bdff416",
+      "entry_hash": "4902de97fe3a8326c50ce6db8e8d6c223393cb4adb5ee2db975cb536ec756fb1"
+    },
+    {
+      "title": "MOJ: ministerial overseas travel and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/moj-ministerial-overseas-travel-and-meetings-july-to-september-2026",
+      "content_id": "cf91ddb2-96c3-4357-95bc-e835afeba52b",
+      "published_at": "2026-12-15T16:00:11+00:00",
+      "updated_at": "2026-12-15T16:00:11+00:00",
+      "retrieved_at": "2026-12-15T22:12:47.929572+00:00",
+      "raw_hash": "6bad365e77a27fff246a6bf2f78f395c5492ffe99fdf1d06cc6ea26ac5cc3d88",
+      "normalized_hash": "a1baaabead6080dc0a0b83751e775ef5e5dbec31651a7019f537882cd7af1f18",
+      "body_chars": 150,
+      "prev_hash": "4902de97fe3a8326c50ce6db8e8d6c223393cb4adb5ee2db975cb536ec756fb1",
+      "entry_hash": "083b5459e51188b84aa1284dff1e7da19ecff6d948f99c873c854e0f03690531"
+    },
+    {
+      "title": "HMP Peterborough: action plan",
+      "url": "https://www.gov.uk/government/publications/hmp-peterborough-action-plan-male",
+      "content_id": "509e3554-a264-4c11-a96e-ebcb3e64e3f6",
+      "published_at": "2020-03-23T00:00:00+00:00",
+      "updated_at": "2026-12-15T15:57:49+00:00",
+      "retrieved_at": "2026-12-15T22:12:48.619909+00:00",
+      "raw_hash": "780a4f8ede75900c42dafb689cbd2b0b1a09711e80194951620e187f11f2b0e4",
+      "normalized_hash": "eda37ab774dba7f5827e12f8b73af01c54f5b1fa851946964b1fcb01d8ab3349",
+      "body_chars": 322,
+      "prev_hash": "083b5459e51188b84aa1284dff1e7da19ecff6d948f99c873c854e0f03690531",
+      "entry_hash": "311badcd7bd604fc827d171e979a78bf6ce024bad72b0d82b1e4980179fe5ffc"
+    },
+    {
+      "title": "Woodhill Prison",
+      "url": "https://www.gov.uk/guidance/woodhill-prison",
+      "content_id": "aa2f724a-92ee-427f-8a79-70663174158d",
+      "published_at": "2020-06-02T00:00:00+01:00",
+      "updated_at": "2026-12-15T13:39:37+00:00",
+      "retrieved_at": "2026-12-15T22:12:49.595512+00:00",
+      "raw_hash": "559cfd5a2dec5df53ed139ac4ec8c1d9d866616c64fef79dab56ca020bce22ec",
+      "normalized_hash": "d24d2d2b83a1165e34cf8da811922d8613b4ea48d3dd82ca69e9f85a64beaa63",
+      "body_chars": 11601,
+      "prev_hash": "311badcd7bd604fc827d171e979a78bf6ce024bad72b0d82b1e4980179fe5ffc",
+      "entry_hash": "55fee04bcc4c8225fd237838f4cf120dc8b1851470b991ebfbb39ae9c49ab764"
+    },
+    {
+      "title": "Channings Wood Prison",
+      "url": "https://www.gov.uk/guidance/channings-wood-prison",
+      "content_id": "66815e43-f5e3-4c2e-93ae-2df84f8e4a1f",
+      "published_at": "2020-04-07T00:00:00+01:00",
+      "updated_at": "2026-12-15T12:42:31+00:00",
+      "retrieved_at": "2026-12-15T22:12:50.548052+00:00",
+      "raw_hash": "9f4c6d231e04605d6fff6da1187b7c6ac8b03e3c5e40db7a7456941d90c9871e",
+      "normalized_hash": "a9b50060d3a14252f72f861fda43e722d5c1417584fd856866c6d2e963a732d4",
+      "body_chars": 12639,
+      "prev_hash": "55fee04bcc4c8225fd237838f4cf120dc8b1851470b991ebfbb39ae9c49ab764",
+      "entry_hash": "86f71d0bc42e6796debe671b7f8b3f8a474409ec68be8b80c4a9fc304dc5c9c6"
+    }
+  ]
+}
